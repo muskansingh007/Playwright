@@ -6,7 +6,7 @@ import { formatAPIRequest } from '../../src/utils/APIHelper';
 import path from 'path';
 import fs from 'fs';
 
-// import { faker } from '@faker-js/faker';
+import { faker } from '@faker-js/faker';
 
 test.use({
     baseURL: process.env.BASE_API_URL,
@@ -51,15 +51,14 @@ test('Create POST API Request using dynamic api request body in playwright & typ
     expect(jsonPOSTAPIResponse.booking.bookingdates.checkout).toBe('2025-01-17');
 });
 
-/**
- * Author Testers Talk
- */
+
 test('Create POST API Request using dynamic api request body in playwright & typescript 2', async ({ request }) => {
 
     // Reading json file
     const filePath = path.join(__dirname, '../../test-data/api_requests/Dynamic_POST_API_Request.json');
     const jsonTemplate = fs.readFileSync(filePath, 'utf-8');
-
+//   faker helper to generate random data for the API request body at runtime. This allows for more dynamic and realistic testing scenarios, as the data can vary with each test execution.
+// faker is a library that generates random data for testing purposes. It can be used to create realistic test data for various scenarios, such as names, addresses, phone numbers, and more. In this case, we are using faker to generate random first names, last names, and total prices for the API request body.
     const firstName = faker.person.firstName();
     const lastName = faker.person.lastName();
     const totalPrice = faker.number.int({ min: 1000, max: 10000 });
