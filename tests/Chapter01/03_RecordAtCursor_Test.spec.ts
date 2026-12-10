@@ -1,9 +1,6 @@
 // Import playwright module
 import { test, expect } from '@playwright/test';
 
-/**
- * Author Testers Talk
- */
 test('Record at cursor test', async ({ page }) => {
     // Go to URL
     await page.goto('https://duckduckgo.com/');

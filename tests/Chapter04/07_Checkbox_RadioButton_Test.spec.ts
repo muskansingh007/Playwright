@@ -1,9 +1,6 @@
 // Import playwright module
 import { test, expect } from '@playwright/test';
 
-/**
- * Author Testers Talk
- */
 test('Working with checkbox & radion buttons in playwright', async ({ page }) => {
     // Go to URL
     await page.goto('https://jqueryui.com/checkboxradio/');

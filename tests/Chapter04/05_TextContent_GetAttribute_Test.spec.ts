@@ -1,9 +1,6 @@
 // Import playwright module
 import { test, expect } from '@playwright/test';
 
-/**
- * Author Testers Talk
- */
 test('Get Text & Get attribute value in playwright', async ({ page }) => {
     // Go to URL
     await page.goto('https://github.com/BakkappaN');

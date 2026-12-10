@@ -7,9 +7,6 @@ import { readExcelFile } from '../../src/utils/ExcelHelper';
 const filePath = path.join(__dirname, '../../test-data/qa/TestData.xlsx');
 const records = readExcelFile(filePath);
 
-/**
- * Author Testers Talk
- */
 for (const record of records) {
 
     test(`Data Driven Testing Using Excel file in playwright : ${record.Skill2}`, { tag: ['@DataDrivenTesting'] }, async ({ page }) => {

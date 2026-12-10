@@ -1,9 +1,6 @@
 // Import playwright module
 import { test, expect } from '@playwright/test';
 
-/**
- * Author Testers Talk
- */
 test('My First Playwright TypeScript Test 1',{tag :['@SmokeTesting']}, async ({ page }) => {
     // Go to URL
     await page.goto('https://www.google.com/');

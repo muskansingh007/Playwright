@@ -18,9 +18,6 @@ const records = parse(
     }
 ) as TestRecords[];
 
-/**
- * Author Testers Talk
- */
 for (const record of records) {
 
     test(`Data Driven Testing Using CSV file in playwright : ${record.Skill1}`, { tag: ['@DataDrivenTesting'] }, async ({ page }) => {

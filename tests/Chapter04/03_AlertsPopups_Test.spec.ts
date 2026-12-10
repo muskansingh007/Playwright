@@ -1,9 +1,6 @@
 // Import playwright module
 import { test, expect } from '@playwright/test';
 
-/**
- * Author Testers Talk
- */
 test('Handling Alert popups in Playwright ', async ({ page }) => {
     // Go to URL
     await page.goto('https://www.selenium.dev/documentation/webdriver/interactions/alerts/');
@@ -16,9 +13,7 @@ test('Handling Alert popups in Playwright ', async ({ page }) => {
     await page.getByText('See an example alert', {exact : true}).click();
 });
 
-/**
- * Author Testers Talk
- */
+
 test('Handling Popups in Playwright ', async ({ page }) => {
     // Go to URL
     await page.goto('https://www.selenium.dev/documentation/webdriver/interactions/alerts/');

@@ -1,9 +1,6 @@
 // Import playwright module
 import { test, expect } from '@playwright/test';
 
-/**
- * Author Testers Talk
- */
 test.describe('SmokeTesting', () => {
     // Write a test
     test('Test 1', async ({ page }) => {
@@ -22,9 +19,6 @@ test.describe('SmokeTesting', () => {
     });
 });
 
-/**
- * Author Testers Talk
- */
 test.describe('RegressionTesting', () => {
     // Write a test
     test('Test 2', async ({ page }) => {

@@ -1,9 +1,7 @@
 // Import playwright module
 import { test, expect } from '@playwright/test';
 
-/**
- * Author Testers Talk
- */
+
 test('My First Playwright TypeScript Test 1',{tag :['@SmokeTesting']}, async ({ page }) => {
     // Go to URL
     await page.goto('https://www.google.com/');
@@ -19,9 +17,6 @@ test('My First Playwright TypeScript Test 1',{tag :['@SmokeTesting']}, async ({ 
     await expect(page).toHaveTitle('Playwright by Testers Talk☑️ - YouTube');
 });
 
-/**
- * Author Testers Talk
- */
 test('My First Playwright TypeScript Test 2',{tag :['@SmokeTesting', '@RegressionTesting']}, async ({ page }) => {
     // Go to URL
     await page.goto('https://www.google.com/');
@@ -37,9 +32,6 @@ test('My First Playwright TypeScript Test 2',{tag :['@SmokeTesting', '@Regressio
     await expect(page).toHaveTitle('Playwright by Testers Talk☑️ - YouTube');
 });
 
-/**
- * Author Testers Talk
- */
 test('My First Playwright TypeScript Test 3',{tag :['@RegressionTesting']}, async ({ page }) => {
     // Go to URL
     await page.goto('https://www.google.com/');

@@ -1,9 +1,6 @@
 // Import playwright module
 import { test } from "../../src/fixture/TestFixture";
 
-/**
- * author Testers Talk
- */
 test('Optimized Page Object Model Test in Playwright', async ({ page, homePage, resultPage, playlistPage, testData }) => {
 
     // Go to URL & Search with keywords

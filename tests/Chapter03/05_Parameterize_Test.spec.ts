@@ -5,9 +5,6 @@ const searchKeywords = ['Playwright by Testers Talk', 'Cypress by Testers Talk',
 
 for (const searchKeyword of searchKeywords) {
 
-    /**
-    * Author Testers Talk
-    */
     test(`Parameterize Tests in Playwright ${searchKeyword}`, async ({ page }) => {
         // Go to URL
         await page.goto('https://www.google.com/');

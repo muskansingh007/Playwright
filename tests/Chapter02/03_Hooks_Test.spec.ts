@@ -35,9 +35,6 @@ test('Test 1', async ({ page }) => {
     await expect(page).toHaveTitle('Playwright by Testers Talk');
 });
 
-/**
- * Author Testers Talk
- */
 test('Test 2', async ({ page }) => {
     console.log('Test2 execution started...');
     // Go to URL

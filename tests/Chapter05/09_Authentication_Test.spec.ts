@@ -7,9 +7,6 @@ import { navigateToApps, stringFormat, waitUntilAppIdle } from '../../src/utils/
 
 const appId = `process.env.CSH_APPID`;
 
-/**
- * Author Testers Talk
- */
 test('Authention Test in Playwright', async ({ page }: { page: Page }) => {
 
   await navigateToApps(page, stringFormat(appId), 'Customer Service Hub');

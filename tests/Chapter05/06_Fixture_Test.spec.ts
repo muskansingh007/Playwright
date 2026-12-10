@@ -5,9 +5,6 @@ import { HomePage } from '../../src/pages/HomePage';
 import { ResultPage } from '../../src/pages/ResultPage';
 import { PlaylistPage } from '../../src/pages/PlaylistPage';
 
-/**
- * author Testers Talk
- */
 test('Implementing fixture in Playwright', async ({ page }) => {
 
     console.log(`Test execution started...`);
