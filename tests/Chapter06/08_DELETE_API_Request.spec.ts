@@ -12,9 +12,6 @@ test.use({
     baseURL: process.env.BASE_API_URL,
 })
 
-/**
- * Author Testers Talk
- */
 test('[10,11] Create DELETE API Request using playwright & typescript', { tag: ['@PlaywrightWithJenkins', '@PlaywrightWithAzureDevOpsPipeline','@PlaywrightWithGitHubActions'] }, async ({ request }) => {
 
     const firstName = faker.person.firstName();
