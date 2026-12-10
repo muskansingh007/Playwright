@@ -4,10 +4,10 @@ import { HomePage } from '../../src/pages/HomePage';
 import { ResultPage } from '../../src/pages/ResultPage';
 import { PlaylistPage } from '../../src/pages/PlaylistPage';
 
-/**
- * author Testers Talk
- */
+
 test('Page Object Model Test in Playwright', async ({ page }) => {
+    // await page.setViewportSize({ width: 640, height: 480 }); // Set the viewport size to test level responsiveness of the application
+    console.log("Test Execution started.......")
 
     // Create object of homepage
     const homePage = new HomePage(page);

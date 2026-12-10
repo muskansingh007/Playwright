@@ -1,8 +1,5 @@
 import { test, expect } from '@playwright/test';
 
-/**
- * Author Testers Talk
- */
 test('[3] Record a test', { tag: ['@PlaywrightWithAzureDevOpsPipeline','@PlaywrightWithGitHubActions'] }, async ({ page }) => {
 
   console.log('Test execution started...');
@@ -27,9 +24,6 @@ test('[3] Record a test', { tag: ['@PlaywrightWithAzureDevOpsPipeline','@Playwri
   });
 });
 
-/**
- * Author Testers Talk
- */
 test('[8] Test 2 will fail', { tag: ['@PlaywrightWithAzureDevOpsPipeline','@PlaywrightWithGitHubActions'] }, async ({ page }) => {
   await page.goto('https://www.youtube.com/@testerstalk');
   expect(true).toBe(false);
