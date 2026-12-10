@@ -12,9 +12,6 @@ test.use({
     baseURL: process.env.BASE_API_URL,
 })
 
-/**
- * Author Testers Talk
- */
 test('Create PUT API Request using playwright & typescript', async ({ request }) => {
 
     const firstName = faker.person.firstName();
